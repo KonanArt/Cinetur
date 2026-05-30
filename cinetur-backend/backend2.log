@@ -1,0 +1,86 @@
+[32m[Nest] 1464  - [39m30/05/2026, 12:20:57 [32m    LOG[39m [38;5;3m[NestFactory] [39m[32mStarting Nest application...[39m
+[32m[Nest] 1464  - [39m30/05/2026, 12:20:57 [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mAppModule dependencies initialized[39m[38;5;3m +28ms[39m
+[32m[Nest] 1464  - [39m30/05/2026, 12:20:57 [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mPrismaModule dependencies initialized[39m[38;5;3m +5ms[39m
+[32m[Nest] 1464  - [39m30/05/2026, 12:20:57 [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mPassportModule dependencies initialized[39m[38;5;3m +0ms[39m
+[32m[Nest] 1464  - [39m30/05/2026, 12:20:57 [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mJwtModule dependencies initialized[39m[38;5;3m +2ms[39m
+[32m[Nest] 1464  - [39m30/05/2026, 12:20:57 [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mConfigHostModule dependencies initialized[39m[38;5;3m +2ms[39m
+[32m[Nest] 1464  - [39m30/05/2026, 12:20:57 [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mConfigModule dependencies initialized[39m[38;5;3m +1ms[39m
+[32m[Nest] 1464  - [39m30/05/2026, 12:20:57 [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mAuthModule dependencies initialized[39m[38;5;3m +1ms[39m
+[32m[Nest] 1464  - [39m30/05/2026, 12:20:57 [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mUsersModule dependencies initialized[39m[38;5;3m +0ms[39m
+[32m[Nest] 1464  - [39m30/05/2026, 12:20:57 [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mMoviesModule dependencies initialized[39m[38;5;3m +1ms[39m
+[32m[Nest] 1464  - [39m30/05/2026, 12:20:57 [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mSessionsModule dependencies initialized[39m[38;5;3m +0ms[39m
+[32m[Nest] 1464  - [39m30/05/2026, 12:20:57 [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mSeatsModule dependencies initialized[39m[38;5;3m +0ms[39m
+[32m[Nest] 1464  - [39m30/05/2026, 12:20:57 [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mSnacksModule dependencies initialized[39m[38;5;3m +0ms[39m
+[32m[Nest] 1464  - [39m30/05/2026, 12:20:57 [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mTicketsModule dependencies initialized[39m[38;5;3m +0ms[39m
+[32m[Nest] 1464  - [39m30/05/2026, 12:20:57 [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mPaymentsModule dependencies initialized[39m[38;5;3m +0ms[39m
+[32m[Nest] 1464  - [39m30/05/2026, 12:20:57 [32m    LOG[39m [38;5;3m[RoutesResolver] [39m[32mAuthController {/api/auth}:[39m[38;5;3m +55ms[39m
+[32m[Nest] 1464  - [39m30/05/2026, 12:20:57 [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/auth/register, POST} route[39m[38;5;3m +3ms[39m
+[32m[Nest] 1464  - [39m30/05/2026, 12:20:57 [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/auth/login, POST} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 1464  - [39m30/05/2026, 12:20:57 [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/auth/forgot-password, POST} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 1464  - [39m30/05/2026, 12:20:57 [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/auth/reset-password, POST} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 1464  - [39m30/05/2026, 12:20:57 [32m    LOG[39m [38;5;3m[RoutesResolver] [39m[32mUsersController {/api/users}:[39m[38;5;3m +0ms[39m
+[32m[Nest] 1464  - [39m30/05/2026, 12:20:57 [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/users, GET} route[39m[38;5;3m +1ms[39m
+[32m[Nest] 1464  - [39m30/05/2026, 12:20:57 [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/users/me, GET} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 1464  - [39m30/05/2026, 12:20:57 [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/users/:id, GET} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 1464  - [39m30/05/2026, 12:20:57 [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/users/me, PATCH} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 1464  - [39m30/05/2026, 12:20:57 [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/users/:id, PATCH} route[39m[38;5;3m +1ms[39m
+[32m[Nest] 1464  - [39m30/05/2026, 12:20:57 [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/users/:id, DELETE} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 1464  - [39m30/05/2026, 12:20:57 [32m    LOG[39m [38;5;3m[RoutesResolver] [39m[32mMoviesController {/api/movies}:[39m[38;5;3m +0ms[39m
+[32m[Nest] 1464  - [39m30/05/2026, 12:20:57 [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/movies, GET} route[39m[38;5;3m +1ms[39m
+[32m[Nest] 1464  - [39m30/05/2026, 12:20:57 [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/movies/:id, GET} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 1464  - [39m30/05/2026, 12:20:57 [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/movies, POST} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 1464  - [39m30/05/2026, 12:20:57 [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/movies/:id, PATCH} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 1464  - [39m30/05/2026, 12:20:57 [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/movies/:id, DELETE} route[39m[38;5;3m +1ms[39m
+[32m[Nest] 1464  - [39m30/05/2026, 12:20:57 [32m    LOG[39m [38;5;3m[RoutesResolver] [39m[32mSessionsController {/api/sessions}:[39m[38;5;3m +0ms[39m
+[32m[Nest] 1464  - [39m30/05/2026, 12:20:57 [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/sessions, GET} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 1464  - [39m30/05/2026, 12:20:57 [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/sessions/:id, GET} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 1464  - [39m30/05/2026, 12:20:57 [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/sessions/:id/seats, GET} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 1464  - [39m30/05/2026, 12:20:57 [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/sessions, POST} route[39m[38;5;3m +1ms[39m
+[32m[Nest] 1464  - [39m30/05/2026, 12:20:57 [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/sessions/:id, PATCH} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 1464  - [39m30/05/2026, 12:20:57 [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/sessions/:id, DELETE} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 1464  - [39m30/05/2026, 12:20:57 [32m    LOG[39m [38;5;3m[RoutesResolver] [39m[32mSeatsController {/api/seats}:[39m[38;5;3m +0ms[39m
+[32m[Nest] 1464  - [39m30/05/2026, 12:20:57 [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/seats/rooms, GET} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 1464  - [39m30/05/2026, 12:20:57 [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/seats/rooms, POST} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 1464  - [39m30/05/2026, 12:20:57 [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/seats/rooms/:id, PATCH} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 1464  - [39m30/05/2026, 12:20:57 [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/seats/room/:roomId, GET} route[39m[38;5;3m +1ms[39m
+[32m[Nest] 1464  - [39m30/05/2026, 12:20:57 [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/seats/:id, GET} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 1464  - [39m30/05/2026, 12:20:57 [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/seats, POST} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 1464  - [39m30/05/2026, 12:20:57 [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/seats/:id, PATCH} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 1464  - [39m30/05/2026, 12:20:57 [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/seats/:id, DELETE} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 1464  - [39m30/05/2026, 12:20:57 [32m    LOG[39m [38;5;3m[RoutesResolver] [39m[32mSnacksController {/api/snacks}:[39m[38;5;3m +0ms[39m
+[32m[Nest] 1464  - [39m30/05/2026, 12:20:57 [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/snacks, GET} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 1464  - [39m30/05/2026, 12:20:57 [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/snacks/:id, GET} route[39m[38;5;3m +1ms[39m
+[32m[Nest] 1464  - [39m30/05/2026, 12:20:57 [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/snacks, POST} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 1464  - [39m30/05/2026, 12:20:57 [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/snacks/:id, PATCH} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 1464  - [39m30/05/2026, 12:20:57 [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/snacks/:id, DELETE} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 1464  - [39m30/05/2026, 12:20:57 [32m    LOG[39m [38;5;3m[RoutesResolver] [39m[32mTicketsController {/api/tickets}:[39m[38;5;3m +0ms[39m
+[32m[Nest] 1464  - [39m30/05/2026, 12:20:57 [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/tickets, GET} route[39m[38;5;3m +1ms[39m
+[32m[Nest] 1464  - [39m30/05/2026, 12:20:57 [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/tickets/:id, GET} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 1464  - [39m30/05/2026, 12:20:57 [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/tickets, POST} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 1464  - [39m30/05/2026, 12:20:57 [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/tickets/:id/cancel, PATCH} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 1464  - [39m30/05/2026, 12:20:57 [32m    LOG[39m [38;5;3m[RoutesResolver] [39m[32mPaymentsController {/api/payments}:[39m[38;5;3m +0ms[39m
+[32m[Nest] 1464  - [39m30/05/2026, 12:20:57 [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/payments, POST} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 1464  - [39m30/05/2026, 12:20:57 [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/payments/ticket/:ticketId, GET} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 1464  - [39m30/05/2026, 12:20:57 [32m    LOG[39m [38;5;3m[NestApplication] [39m[32mNest application successfully started[39m[38;5;3m +5ms[39m
+[31m[Nest] 1464  - [39m30/05/2026, 12:20:57 [31m  ERROR[39m [38;5;3m[NestApplication] [39m[31mError: listen EADDRINUSE: address already in use :::3000[39m[38;5;3m +2ms[39m
+node:net:1940
+    const ex = new UVExceptionWithHostPort(err, 'listen', address, port);
+               ^
+
+Error: listen EADDRINUSE: address already in use :::3000
+    at Server.setupListenHandle [as _listen2] (node:net:1940:16)
+    at listenInCluster (node:net:1997:12)
+    at Server.listen (node:net:2102:7)
+    at ExpressAdapter.listen (C:\Users\Arthur\2026.1\tececonst\react-native\cinetur\cinetur-backend\node_modules\@nestjs\platform-express\adapters\express-adapter.js:95:32)
+    at C:\Users\Arthur\2026.1\tececonst\react-native\cinetur\cinetur-backend\node_modules\@nestjs\core\nest-application.js:183:30
+    at new Promise (<anonymous>)
+    at NestApplication.listen (C:\Users\Arthur\2026.1\tececonst\react-native\cinetur\cinetur-backend\node_modules\@nestjs\core\nest-application.js:173:16)
+    at async bootstrap (C:\Users\Arthur\2026.1\tececonst\react-native\cinetur\cinetur-backend\src\main.ts:40:3) {
+  code: 'EADDRINUSE',
+  errno: -4091,
+  syscall: 'listen',
+  address: '::',
+  port: 3000
+}
+
+Node.js v22.22.0

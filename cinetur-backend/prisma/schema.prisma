@@ -1,0 +1,160 @@
+// prisma/schema.prisma
+
+generator client {
+  provider = "prisma-client-js"
+}
+
+datasource db {
+  provider = "sqlite"
+  url      = env("DATABASE_URL")
+}
+
+model User {
+  id                String   @id @default(uuid())
+  name              String
+  email             String   @unique
+  password          String
+  phone             String?
+  role              String   @default("USER") // USER | ADMIN
+  resetPasswordToken String?
+  createdAt         DateTime @default(now())
+  updatedAt         DateTime @updatedAt
+  tickets           Ticket[]
+
+  @@map("users")
+}
+
+model Movie {
+  id          String    @id @default(uuid())
+  title       String
+  synopsis    String
+  duration    Int       // minutes
+  genre       String
+  rating      String    // LIVRE, 10, 12, 14, 16, 18
+  posterUrl   String?
+  trailerUrl  String?
+  director    String?
+  cast        String?
+  isActive    Boolean   @default(true)
+  createdAt   DateTime  @default(now())
+  updatedAt   DateTime  @updatedAt
+  sessions    Session[]
+
+  @@map("movies")
+}
+
+model Room {
+  id        String    @id @default(uuid())
+  name      String
+  capacity  Int
+  type      String    @default("2D") // 2D | 3D | IMAX
+  isActive  Boolean   @default(true)
+  createdAt DateTime  @default(now())
+  updatedAt DateTime  @updatedAt
+  seats     Seat[]
+  sessions  Session[]
+
+  @@map("rooms")
+}
+
+model Seat {
+  id         String          @id @default(uuid())
+  roomId     String
+  row        String          // A, B, C, ...
+  number     Int
+  type       String          @default("STANDARD") // STANDARD | VIP | WHEELCHAIR
+  room       Room            @relation(fields: [roomId], references: [id])
+  reservations SeatReservation[]
+
+  @@unique([roomId, row, number])
+  @@map("seats")
+}
+
+model Session {
+  id           String          @id @default(uuid())
+  movieId      String
+  roomId       String
+  dateTime     DateTime
+  language     String          @default("DUB") // DUB | LEG
+  price        Float
+  isActive     Boolean         @default(true)
+  createdAt    DateTime        @default(now())
+  updatedAt    DateTime        @updatedAt
+  movie        Movie           @relation(fields: [movieId], references: [id])
+  room         Room            @relation(fields: [roomId], references: [id])
+  tickets      Ticket[]
+  reservations SeatReservation[]
+
+  @@map("sessions")
+}
+
+model SeatReservation {
+  id        String  @id @default(uuid())
+  sessionId String
+  seatId    String
+  ticketId  String?
+  session   Session @relation(fields: [sessionId], references: [id])
+  seat      Seat    @relation(fields: [seatId], references: [id])
+  ticket    Ticket? @relation(fields: [ticketId], references: [id])
+
+  @@unique([sessionId, seatId])
+  @@map("seat_reservations")
+}
+
+model Snack {
+  id          String       @id @default(uuid())
+  name        String
+  description String?
+  price       Float
+  imageUrl    String?
+  category    String       @default("FOOD") // FOOD | DRINK | COMBO
+  isActive    Boolean      @default(true)
+  createdAt   DateTime     @default(now())
+  updatedAt   DateTime     @updatedAt
+  ticketSnacks TicketSnack[]
+
+  @@map("snacks")
+}
+
+model Ticket {
+  id          String          @id @default(uuid())
+  userId      String
+  sessionId   String
+  paymentId   String?         @unique
+  totalAmount Float
+  status      String          @default("PENDING") // PENDING | CONFIRMED | CANCELLED
+  qrCode      String?
+  createdAt   DateTime        @default(now())
+  updatedAt   DateTime        @updatedAt
+  user        User            @relation(fields: [userId], references: [id])
+  session     Session         @relation(fields: [sessionId], references: [id])
+  payment     Payment?        @relation(fields: [paymentId], references: [id])
+  seats       SeatReservation[]
+  snacks      TicketSnack[]
+
+  @@map("tickets")
+}
+
+model TicketSnack {
+  id       String @id @default(uuid())
+  ticketId String
+  snackId  String
+  quantity Int    @default(1)
+  ticket   Ticket @relation(fields: [ticketId], references: [id])
+  snack    Snack  @relation(fields: [snackId], references: [id])
+
+  @@map("ticket_snacks")
+}
+
+model Payment {
+  id            String   @id @default(uuid())
+  amount        Float
+  method        String   // CREDIT_CARD | DEBIT_CARD | PIX | CASH
+  status        String   @default("PENDING") // PENDING | APPROVED | DECLINED | REFUNDED
+  transactionId String?
+  createdAt     DateTime @default(now())
+  updatedAt     DateTime @updatedAt
+  ticket        Ticket?
+
+  @@map("payments")
+}
